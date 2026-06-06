@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent IA - Votre PME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Agent IA pour PME</h1>
+      <p>Discutez avec notre assistant virtuel</p>
+      <div class="voice-controls">
+        <button id="voice-btn" class="voice-btn" title="Parler">
+          <span class="mic-icon">🎤</span>
+        </button>
+        <button id="toggle-speak-btn" class="voice-btn" title="Activer/Désactiver la voix">
+          <span class="speaker-icon">🔊</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="chat-container">
+      <div id="chat-messages" class="chat-messages"></div>
+      <div class="input-container">
+        <input type="text" id="user-input" placeholder="Tapez ou parlez votre message..." autocomplete="off">
+        <button id="voice-input-btn" class="voice-input-btn" title="Parler">🎤</button>
+        <button id="send-btn">Envoyer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
